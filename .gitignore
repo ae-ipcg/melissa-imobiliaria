@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+
+# Ficheiros de build
+dist/
+build/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Ficheiros do sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ficheiros temporários
+*.tmp
+*.temp
