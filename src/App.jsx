@@ -167,7 +167,7 @@ const navItems = [
 function Logo() {
   return (
     <Link to="/" className="logo-wrap">
-      <img src="src/public/logo.webp" alt="MELISSA Imobiliária" />
+      <img src="/src/public/logo.webp" alt="MELISSA Imobiliária" />
     </Link>
   );
 }
@@ -1024,7 +1024,7 @@ function About() {
           src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85"
           alt="Arquitectura contemporânea"
         /> */}
-        <img src="src/public/logo.webp" alt="Logotipo MELISSA IMOBILIÁRIA" />
+        <img src="./public/logo.webp" alt="Logotipo MELISSA IMOBILIÁRIA" />
       </section>
       <section className="section container about-values">
         <div>
